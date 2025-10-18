@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top-Up Center Nepal - MLBB Diamonds & More</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f0f0f0; color: #333; }
+        header { background: linear-gradient(to right, #6a0dad, #8b5cf6); color: white; text-align: center; padding: 20px; }
+        .banner { font-size: 2em; margin: 10px 0; }
+        .pricing { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 20px 0; }
+        .price-tier { background: #fff; border: 2px solid #8b5cf6; padding: 10px; border-radius: 10px; min-width: 120px; text-align: center; }
+        form { max-width: 500px; margin: 20px auto; padding: 20px; background: white; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        input, select, textarea { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ddd; border-radius: 5px; }
+        button { background: #6a0dad; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; width: 100%; }
+        button:hover { background: #8b5cf6; }
+        footer { text-align: center; padding: 10px; background: #333; color: white; }
+        @media (max-width: 600px) { .banner { font-size: 1.5em; } .pricing { flex-direction: column; } }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="banner">
+            ▲ TOP-UP CENTER NEPAL 💎<br>
+            MLBB - PUBG - FREE FIRE
+        </div>
+        <p>Everyone gets special discount on every 5th purchase!</p>
+    </header>
+
+    <section style="text-align: center; padding: 20px;">
+        <h2>MLBB Diamond Top-Up Plans (in NPR)</h2>
+        <div class="pricing">
+            <div class="price-tier">Weekly<br>💎 = ₹225</div>
+            <div class="price-tier">2 Weekly<br>₹450</div>
+            <div class="price-tier">3 Weekly<br>💎 = ₹675</div>
+            <div class="price-tier">4 Weekly<br>₹900</div>
+            <div class="price-tier">5 Weekly<br>💎 = ₹1,125</div>
+        </div>
+        <p>Fast delivery to your in-game account. Secure & Instant!</p>
+    </section>
+
+    <form action="/YOUR_FORMSPREE_ENDPOINT" method="POST">
+        <h3 style="text-align: center;">Place Your Order</h3>
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="game">Game:</label>
+        <select id="game" name="game" required>
+            <option value="">Select Game</option>
+            <option value="MLBB">Mobile Legends: Bang Bang (MLBB)</option>
+            <option value="PUBG">PUBG Mobile</option>
+            <option value="Free Fire">Free Fire</option>
+        </select>
+
+        <label for="plan">Top-Up Plan:</label>
+        <select id="plan" name="plan" required>
+            <option value="">Select Plan</option>
+            <option value="Weekly 💎=₹225">Weekly (₹225)</option>
+            <option value="2 Weekly=₹450">2 Weekly (₹450)</option>
+            <option value="3 Weekly 💎=₹675">3 Weekly (₹675)</option>
+            <option value="4 Weekly=₹900">4 Weekly (₹900)</option>
+            <option value="5 Weekly 💎=₹1,125">5 Weekly (₹1,125)</option>
+        </select>
+
+        <label for="playerid">Player ID / Account Details:</label>
+        <input type="text" id="playerid" name="playerid" placeholder="Enter your MLBB Player ID or server details" required>
+
+        <label for="payment">Payment Method:</label>
+        <textarea id="payment" name="payment" placeholder="e.g., Bank transfer to [Your Bank], Khalti, eSewa, or COD" rows="3" required></textarea>
+
+        <label for="message">Additional Notes:</label>
+        <textarea id="message" name="message" rows="3" placeholder="Any special requests?"></textarea>
+
+        <button type="submit">Send Order to Top-Up Center</button>
+    </form>
+
+    <footer>
+        <p>&copy; 2023 Top-Up Center Nepal. Orders processed within 24 hours. Contact: puzanshrestha699@gmail.com</p>
+    </footer>
+</body>
+</html>
